@@ -191,9 +191,69 @@ The following API scenarios were manually tested during development:
 - Required input fields are validated.
 - Environment variables are excluded from Git tracking.
 
-## Code0 Usage
+## AI-Assisted Development
 
-Code0 was used as an AI-assisted development tool during the assessment. Document genuine usage examples here, including the task, the suggestion received, and how the result was reviewed or tested.
+AI-assisted development tools were used during the development of CareerTrack to support code understanding, implementation, debugging, testing, and documentation. These tools helped improve development efficiency while keeping the developer responsible for reviewing, understanding, and verifying the final implementation.
+
+### 1. CodeZero VS Code Extension
+
+The CodeZero extension was included in the VS Code development environment as an AI-assisted development tool.
+
+Its intended role in the development workflow included:
+
+- Exploring the project structure and understanding the organization of frontend and backend files.
+- Reviewing source code to identify areas that could be improved.
+- Supporting the understanding of React components, Express routes, and backend functionality.
+- Helping evaluate implementation approaches for application features.
+- Supporting code quality reviews and maintainability considerations.
+
+### 2. ChatGPT
+
+ChatGPT was used as an AI-assisted development and problem-solving tool throughout the CareerTrack development process.
+
+Key areas where ChatGPT provided assistance included:
+
+**Backend Development**
+- Understanding and implementing JWT-based authentication.
+- Developing protected API routes using authentication middleware.
+- Implementing user-specific access control for job applications.
+- Improving request validation and API error handling.
+
+**Database Integration**
+- Troubleshooting MongoDB Atlas connectivity issues.
+- Understanding Mongoose schemas, models, and database relationships.
+- Supporting the implementation of user-linked application records.
+
+**Frontend and Backend Debugging**
+- Identifying and resolving implementation issues.
+- Understanding API request and response handling.
+- Troubleshooting authentication and CRUD operation errors.
+- Reviewing frontend and backend integration.
+
+**Testing and Documentation**
+- Preparing API testing scenarios for authentication and application management.
+- Reviewing GET, POST, PUT, and DELETE operations.
+- Organizing project documentation and preparing the README.
+- Improving the clarity of technical explanations.
+
+### 3. Development and Verification
+
+AI-assisted outputs were treated as development support rather than automatically accepted solutions. Code changes were reviewed and understood before being incorporated into the project.
+
+The application was manually tested to verify important functionality, including:
+
+- User registration and login.
+- JWT authentication and protected API access.
+- Rejection of invalid or missing authentication tokens.
+- Retrieving job applications belonging to the authenticated user.
+- Creating, updating, and deleting job applications.
+- MongoDB database connectivity and data persistence.
+
+### 4. Responsible Use of AI Tools
+
+AI tools were used to support development and problem-solving. The developer remained responsible for implementation decisions, reviewing generated suggestions, understanding the code, and verifying application behaviour.
+
+The final application functionality and API responses were manually checked to ensure that the implemented features worked as expected.
 
 ## Future Improvements
 
