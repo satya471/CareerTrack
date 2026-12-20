@@ -193,7 +193,23 @@ The following API scenarios were manually tested during development:
 
 ## AI-Assisted Development
 
-AI-assisted development tools were used during the development of CareerTrack to support code understanding, implementation, debugging, testing, and documentation. These tools helped improve development efficiency while keeping the developer responsible for reviewing, understanding, and verifying the final implementation.
+Code0 was used as an AI-assisted development tool while building and refining **CareerTrack**. Below is a summary of how suggestions were used, reviewed, and verified before committing code:
+
+- **Express & Mongoose scaffolding (`server/`)**
+  - **Task:** Drafted initial route handlers and schema structure for `Application.js`, `user.js`, `authRoutes.js`, and `applicationRoutes.js`.
+  - **Review & testing:** Verified field validation, status enum values (`Applied`, `Interview`, `Assessment`, `Offer`, `Rejected`, `Saved`, `Withdrawn`), and ownership checks so users can only read or modify their own records.
+
+- **Authentication & middleware (`authMiddleware.js`)**
+  - **Task:** Suggested patterns for `bcrypt` password hashing and JWT `Authorization: Bearer` token verification.
+  - **Review & testing:** Manually tested registration, login, missing/expired token rejection, and protected CRUD calls.
+
+- **Frontend state & API integration (`client/src/`)**
+  - **Task:** Helped structure React/Vite forms and CRUD request flows for managing job applications.
+  - **Review & testing:** Checked loading/error states, token attachment, and end-to-end create, update, and delete behaviour against `http://localhost:5000`.
+
+- **Documentation & edge-case checks**
+  - **Task:** Assisted with drafting setup steps, `.env.example` notes, and manual API test checklists.
+  - **Review & testing:** Confirmed commands from a clean setup and removed any unverified claims.
 
 ### 1. CodeZero VS Code Extension
 
