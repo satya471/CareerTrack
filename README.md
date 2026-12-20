@@ -1,6 +1,11 @@
 # CareerTrack – Job Application Tracker
 
 CareerTrack is a full-stack MERN application that helps job seekers organize, manage, and track their job applications in one place.
+## Live Demo
+
+- **Frontend:** https://career-track-theta-eight.vercel.app
+- **Backend API:** https://careertrack-1bk2.onrender.com
+- **GitHub Repository:** https://github.com/satya471/CareerTrack
 
 ## Features
 
